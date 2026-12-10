@@ -47,7 +47,7 @@ for _ in 1 2 3 4 5; do
 done
 
 if [ -z "$serial" ]; then
-    notify "$name not found over adb. Plug in USB, or turn on Wireless debugging (same Wi-Fi, paired once)."
+    notify "$name not found over adb. Plug in USB or turn on Wireless debugging. Phone visible but still failing? Pairing expired: re-pair (adb pair)."
     exit 1
 fi
 
